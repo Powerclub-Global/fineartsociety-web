@@ -1,0 +1,82 @@
+{
+ "performers": [
+  {
+   "slug": "b1tbaby",
+   "name": "B1tBaby",
+   "discipline": "DJ",
+   "tier": "managed",
+   "city": "Miami",
+   "published": false,
+   "bio": null,
+   "portrait": null,
+   "instagram": null,
+   "mix": null,
+   "genres": []
+  },
+  {
+   "slug": "innaya",
+   "name": "Innaya",
+   "discipline": "DJ",
+   "tier": "booked",
+   "city": "Miami",
+   "published": false,
+   "bio": null,
+   "portrait": null,
+   "instagram": null,
+   "mix": null,
+   "genres": []
+  },
+  {
+   "slug": "magician-on-duty",
+   "name": "Magician on Duty",
+   "discipline": "DJ",
+   "tier": "booked",
+   "city": "Miami",
+   "published": false,
+   "bio": null,
+   "portrait": null,
+   "instagram": null,
+   "mix": null,
+   "genres": []
+  },
+  {
+   "slug": "daria-marchi",
+   "name": "Daria Marchi",
+   "discipline": "DJ",
+   "tier": "booked",
+   "city": "Miami",
+   "published": false,
+   "bio": null,
+   "portrait": null,
+   "instagram": null,
+   "mix": null,
+   "genres": []
+  },
+  {
+   "slug": "brooke-brazelton",
+   "name": "Brooke Brazelton",
+   "discipline": "DJ",
+   "tier": "booked",
+   "city": "Miami",
+   "published": false,
+   "bio": null,
+   "portrait": null,
+   "instagram": null,
+   "mix": null,
+   "genres": []
+  },
+  {
+   "slug": "ben-loyd",
+   "name": "Ben Loyd",
+   "discipline": "DJ",
+   "tier": "booked",
+   "city": "Miami",
+   "published": false,
+   "bio": null,
+   "portrait": null,
+   "instagram": null,
+   "mix": null,
+   "genres": []
+  }
+ ]
+}

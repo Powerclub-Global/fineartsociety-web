@@ -1,31 +1,16 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
-};
-
-module.exports = {
   images: {
-    domains: ['fine-art-society.vercel.app'], // Add external domains if images are hosted externally
+    formats: ["image/avif", "image/webp"],
+    minimumCacheTTL: 2678400,
   },
-};
-
-module.exports = {
-  images: {
-    unoptimized: true,
-  },
-};
-
-module.exports = {
-  async rewrites() {
+  async redirects() {
     return [
-      {
-        source: '/:path*',
-        destination: '/:path*',
-      },
+      { source: "/contact", destination: "/inquire", permanent: true },
+      { source: "/Index", destination: "/", permanent: true },
     ];
   },
 };
-
 
 export default nextConfig;
