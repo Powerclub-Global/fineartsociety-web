@@ -72,7 +72,7 @@ const Footer = () => {
         {/* Copyright Section */}
         <div className="text-center mt-4">
           <p style={{ color: yellowColor }} className="text-[11px] font-cinzel">
-            Powerclub Global LLC© 2024
+            Powerclub Global LLC © {new Date().getFullYear()}
           </p>
           <p style={{ color: brownColor }} className="text-[5px] font-cinzel">
             Designed and Developed by powerclubglobal.com | Email: innovate@powerclubglobal.com
